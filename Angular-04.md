@@ -11,7 +11,7 @@
 * **tsconfig.json** > type script settings 
 * **tslint.json** > for write clean code 
 
-* index.html is important 
+* **index.html** is important 
 <pre>
   =app-root= =/app-root=
 </pre>
