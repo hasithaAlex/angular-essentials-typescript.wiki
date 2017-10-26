@@ -13,7 +13,7 @@
 
 * index.html is important 
 <pre>
-  =app-root= =/app-root=
+  =app-root= =app-root=
 <pre>
 * **main.ts** > responsible for start app.
 * **polyfills.ts** > help to working older bowers. 
